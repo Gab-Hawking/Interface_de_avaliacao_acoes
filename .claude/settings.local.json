@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(winget search:*)",
+      "Bash(winget upgrade:*)",
+      "Bash(pip show:*)",
+      "Bash(npm:*)",
+      "Bash(pip list:*)",
+      "Bash(pip --version)",
+      "Bash(python -c \"import yfinance\")",
+      "Bash(python -c \"import streamlit; print\\(dir\\(streamlit\\)\\)\")",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:pypi.org)",
+      "WebFetch(domain:ranaroussi.github.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:stackoverflow.com)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(timeout 10 streamlit run app.py --server.headless true --server.port 8501)"
+    ]
+  }
+}
